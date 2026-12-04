@@ -1,0 +1,39 @@
+body {
+  background-color: #f4f6f9;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+h1 {
+  color: #2c3e50;
+  font-weight: 700;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.card-header {
+  font-weight: 600;
+}
+
+#errorBox:empty {
+  display: none;
+}
+
+#errorBox {
+  background-color: #fdecea;
+  border: 1px solid #f5c2c7;
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+
+.student-item {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.student-item:last-child {
+  border-bottom: none;
+}
